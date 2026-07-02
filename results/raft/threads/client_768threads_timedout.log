@@ -1,0 +1,57 @@
+2026-05-20 15:43:16:576 0 sec: 0 operations; est completion in 0 second 
+2026-05-20 15:43:21:529 5 sec: 2817 operations; 563.4 current ops/sec; est completion in 1 hour 28 minutes [READ AverageLatency(us)=273067.96] [UPDATE AverageLatency(us)=272160.38] 
+2026-05-20 15:43:26:529 10 sec: 13440 operations; 2124.6 current ops/sec; est completion in 37 minutes [READ AverageLatency(us)=406677.04] [UPDATE AverageLatency(us)=384414.99] 
+2026-05-20 15:43:31:530 15 sec: 28905 operations; 3093 current ops/sec; est completion in 25 minutes [READ AverageLatency(us)=167308.4] [UPDATE AverageLatency(us)=168074.91] 
+2026-05-20 15:43:36:529 20 sec: 43587 operations; 2936.4 current ops/sec; est completion in 22 minutes [READ AverageLatency(us)=176831.52] [UPDATE AverageLatency(us)=176713.29] 
+2026-05-20 15:43:41:529 25 sec: 59048 operations; 3092.2 current ops/sec; est completion in 20 minutes [READ AverageLatency(us)=164865.44] [UPDATE AverageLatency(us)=165032.4] 
+2026-05-20 15:43:46:533 30 sec: 74939 operations; 3178.2 current ops/sec; est completion in 19 minutes [READ AverageLatency(us)=159744.89] [UPDATE AverageLatency(us)=161637.92] 
+2026-05-20 15:43:51:529 35 sec: 90852 operations; 3182.6 current ops/sec; est completion in 18 minutes [READ AverageLatency(us)=161603.86] [UPDATE AverageLatency(us)=162098.02] 
+2026-05-20 15:43:56:529 40 sec: 105977 operations; 3025 current ops/sec; est completion in 18 minutes [READ AverageLatency(us)=167934.09] [UPDATE AverageLatency(us)=168776.03] 
+2026-05-20 15:44:01:529 45 sec: 121816 operations; 3167.8 current ops/sec; est completion in 17 minutes [READ AverageLatency(us)=163453.96] [UPDATE AverageLatency(us)=161365.78] 
+2026-05-20 15:44:06:529 50 sec: 136966 operations; 3030 current ops/sec; est completion in 17 minutes [READ AverageLatency(us)=168772.83] [UPDATE AverageLatency(us)=168630.26] 
+2026-05-20 15:44:11:530 55 sec: 151386 operations; 2884 current ops/sec; est completion in 17 minutes [READ AverageLatency(us)=174275.94] [UPDATE AverageLatency(us)=172661.84] 
+2026-05-20 15:44:16:529 60 sec: 166893 operations; 3101.4 current ops/sec; est completion in 16 minutes [READ AverageLatency(us)=167056.89] [UPDATE AverageLatency(us)=165681.35] 
+2026-05-20 15:44:21:529 65 sec: 182233 operations; 3068 current ops/sec; est completion in 16 minutes [READ AverageLatency(us)=164916.15] [UPDATE AverageLatency(us)=167316.89] 
+2026-05-20 15:44:26:529 70 sec: 197724 operations; 3098.2 current ops/sec; est completion in 16 minutes [READ AverageLatency(us)=166805.08] [UPDATE AverageLatency(us)=166038.37] 
+2026-05-20 15:44:31:529 75 sec: 213017 operations; 3058.6 current ops/sec; est completion in 16 minutes [READ AverageLatency(us)=169029.06] [UPDATE AverageLatency(us)=169183.1] 
+2026-05-20 15:44:36:529 80 sec: 228219 operations; 3040.4 current ops/sec; est completion in 16 minutes [READ AverageLatency(us)=167729] [UPDATE AverageLatency(us)=169971.1] 
+2026-05-20 15:44:41:530 85 sec: 243416 operations; 3039.4 current ops/sec; est completion in 16 minutes [READ AverageLatency(us)=169647.83] [UPDATE AverageLatency(us)=166984.73] 
+2026-05-20 15:44:46:529 90 sec: 259112 operations; 3139.2 current ops/sec; est completion in 15 minutes [READ AverageLatency(us)=162889.96] [UPDATE AverageLatency(us)=164676.02] 
+2026-05-20 15:44:51:529 95 sec: 274606 operations; 3098.8 current ops/sec; est completion in 15 minutes [READ AverageLatency(us)=162526.7] [UPDATE AverageLatency(us)=164089.38] 
+2026-05-20 15:44:56:529 100 sec: 289960 operations; 3070.8 current ops/sec; est completion in 15 minutes [READ AverageLatency(us)=168972.51] [UPDATE AverageLatency(us)=169317.91] 
+
+---------
+
+Op Timed out...127.0.0.1:35001 2778
+Op Timed out...127.0.0.1:35001 2748
+Op Timed out...127.0.0.1:35001 2782
+Op Timed out...127.0.0.1:35001 2802
+Op Timed out...127.0.0.1:35001 2760
+Op Timed out...127.0.0.1:35001 2795
+Op Timed out...127.0.0.1:35001 2783
+Op Timed out...127.0.0.1:35001 2767
+Op Timed out...127.0.0.1:35001 2808
+Op Timed out...127.0.0.1:35001 2746
+Op Timed out...127.0.0.1:35001 2747
+Op Timed out...127.0.0.1:35001 2752
+Op Timed out...127.0.0.1:35001 2817
+Op Timed out...127.0.0.1:35001 2789
+Op Timed out...127.0.0.1:35001 2786
+Op Timed out...127.0.0.1:35001 2793
+Op Timed out...127.0.0.1:35001 2751
+Op Timed out...127.0.0.1:35001 2776
+Op Timed out...127.0.0.1:35001 2791
+Op Timed out...127.0.0.1:35001 2750
+Op Timed out...127.0.0.1:35001 2827
+Op Timed out...127.0.0.1:35001 2832
+Op Timed out...127.0.0.1:35001 2835
+Op Timed out...127.0.0.1:35001 2754
+Op Timed out...127.0.0.1:35001 2780
+Op Timed out...127.0.0.1:35001 2741
+Op Timed out...127.0.0.1:35001 2756
+Op Timed out...127.0.0.1:35001 2772
+
+----------
+
+bash start-processes-local.sh 3
+bash exec.sh 768 1000 127.0.0.1:35000,127.0.0.1:35001,127.0.0.1:35002 50 50

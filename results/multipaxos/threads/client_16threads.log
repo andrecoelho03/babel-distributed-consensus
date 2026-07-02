@@ -1,0 +1,109 @@
+2026-05-20 21:39:48:235 0 sec: 0 operations; est completion in 0 second 
+2026-05-20 21:39:53:202 5 sec: 94854 operations; 18970.8 current ops/sec; est completion in 2 minutes [READ AverageLatency(us)=735.91] [UPDATE AverageLatency(us)=773.31] 
+2026-05-20 21:39:58:202 10 sec: 230497 operations; 27128.6 current ops/sec; est completion in 2 minutes [READ AverageLatency(us)=569.59] [UPDATE AverageLatency(us)=605.8] 
+2026-05-20 21:40:03:203 15 sec: 371321 operations; 28164.8 current ops/sec; est completion in 1 minute [READ AverageLatency(us)=549.7] [UPDATE AverageLatency(us)=582.47] 
+2026-05-20 21:40:08:202 20 sec: 501480 operations; 26031.8 current ops/sec; est completion in 1 minute [READ AverageLatency(us)=596.45] [UPDATE AverageLatency(us)=628.84] 
+2026-05-20 21:40:13:202 25 sec: 642578 operations; 28219.6 current ops/sec; est completion in 1 minute [READ AverageLatency(us)=548.82] [UPDATE AverageLatency(us)=580.95] 
+2026-05-20 21:40:18:202 30 sec: 790147 operations; 29513.8 current ops/sec; est completion in 1 minute [READ AverageLatency(us)=525.51] [UPDATE AverageLatency(us)=554.94] 
+2026-05-20 21:40:23:202 35 sec: 928076 operations; 27585.8 current ops/sec; est completion in 1 minute [READ AverageLatency(us)=561.97] [UPDATE AverageLatency(us)=594.61] 
+2026-05-20 21:40:28:202 40 sec: 1072075 operations; 28799.8 current ops/sec; est completion in 1 minute [READ AverageLatency(us)=538.54] [UPDATE AverageLatency(us)=568.82] 
+2026-05-20 21:40:33:202 45 sec: 1220785 operations; 29742 current ops/sec; est completion in 1 minute [READ AverageLatency(us)=516.15] [UPDATE AverageLatency(us)=556.12] 
+2026-05-20 21:40:38:202 50 sec: 1368184 operations; 29479.8 current ops/sec; est completion in 1 minute [READ AverageLatency(us)=525.68] [UPDATE AverageLatency(us)=556.37] 
+2026-05-20 21:40:43:202 55 sec: 1512843 operations; 28931.8 current ops/sec; est completion in 55 seconds [READ AverageLatency(us)=531.56] [UPDATE AverageLatency(us)=570.87] 
+2026-05-20 21:40:48:202 60 sec: 1648038 operations; 27039 current ops/sec; est completion in 50 seconds [READ AverageLatency(us)=566.41] [UPDATE AverageLatency(us)=613.19] 
+2026-05-20 21:40:53:202 65 sec: 1789284 operations; 28249.2 current ops/sec; est completion in 44 seconds [READ AverageLatency(us)=549.25] [UPDATE AverageLatency(us)=580.02] 
+2026-05-20 21:40:58:202 70 sec: 1931224 operations; 28388 current ops/sec; est completion in 39 seconds [READ AverageLatency(us)=541.46] [UPDATE AverageLatency(us)=582.33] 
+2026-05-20 21:41:03:203 75 sec: 2079012 operations; 29557.6 current ops/sec; est completion in 34 seconds [READ AverageLatency(us)=521.5] [UPDATE AverageLatency(us)=557.95] 
+2026-05-20 21:41:08:202 80 sec: 2221858 operations; 28569.2 current ops/sec; est completion in 29 seconds [READ AverageLatency(us)=543.84] [UPDATE AverageLatency(us)=572.64] 
+2026-05-20 21:41:13:202 85 sec: 2358958 operations; 27420 current ops/sec; est completion in 24 seconds [READ AverageLatency(us)=474.82] [CLEANUP AverageLatency(us)=0.4] [UPDATE AverageLatency(us)=503.2] 
+2026-05-20 21:41:18:202 90 sec: 2482936 operations; 24795.6 current ops/sec; est completion in 19 seconds [READ AverageLatency(us)=427.08]  [UPDATE AverageLatency(us)=457.23] 
+2026-05-20 21:41:23:202 95 sec: 2611348 operations; 25682.4 current ops/sec; est completion in 15 seconds [READ AverageLatency(us)=406.41]  [UPDATE AverageLatency(us)=446.97] 
+2026-05-20 21:41:28:202 100 sec: 2736248 operations; 24980 current ops/sec; est completion in 10 seconds [READ AverageLatency(us)=420.12]  [UPDATE AverageLatency(us)=457.23] 
+2026-05-20 21:41:33:202 105 sec: 2852586 operations; 23267.6 current ops/sec; est completion in 6 second [READ AverageLatency(us)=453.25]  [UPDATE AverageLatency(us)=488.54] 
+2026-05-20 21:41:38:202 110 sec: 2980099 operations; 25502.6 current ops/sec; est completion in 1 second [READ AverageLatency(us)=408.95]  [UPDATE AverageLatency(us)=450.39] 
+2026-05-20 21:41:40:180 111 sec: 3000000 operations; 10061.17 current ops/sec; [READ AverageLatency(us)=467.54] [CLEANUP AverageLatency(us)=0.82] [UPDATE AverageLatency(us)=517.76] 
+
+
+---------
+[OVERALL], RunTime(ms), 111978
+[OVERALL], Throughput(ops/sec), 26790.976799014094
+[TOTAL_GCS_G1_Young_Generation], Count, 70
+[TOTAL_GC_TIME_G1_Young_Generation], Time(ms), 749
+[TOTAL_GC_TIME_%_G1_Young_Generation], Time(%), 0.6688813874153852
+[TOTAL_GCS_G1_Concurrent_GC], Count, 26
+[TOTAL_GC_TIME_G1_Concurrent_GC], Time(ms), 56
+[TOTAL_GC_TIME_%_G1_Concurrent_GC], Time(%), 0.050009823358159636
+[TOTAL_GCS_G1_Old_Generation], Count, 0
+[TOTAL_GC_TIME_G1_Old_Generation], Time(ms), 0
+[TOTAL_GC_TIME_%_G1_Old_Generation], Time(%), 0.0
+[TOTAL_GCs], Count, 96
+[TOTAL_GC_TIME], Time(ms), 805
+[TOTAL_GC_TIME_%], Time(%), 0.7188912107735448
+[READ], Operations, 1499785
+[READ], AverageLatency(us), 521.8829992298896
+[READ], MinLatency(us), 204
+[READ], MaxLatency(us), 211426
+[READ], Return=OK, 1500247
+[READ], 0, 723.2315322804101
+[READ], 5000, 558.9190928239606
+[READ], 10000, 549.8754712168022
+[READ], 15000, 598.9504178015789
+[READ], 20000, 546.0126786244329
+[READ], 25000, 527.7657662571416
+[READ], 30000, 556.9843525283322
+[READ], 35000, 543.0206557607246
+[READ], 40000, 514.2464191052449
+[READ], 45000, 525.5572741111232
+[READ], 50000, 531.6016779642182
+[READ], 55000, 569.8695762915019
+[READ], 60000, 550.7919085864278
+[READ], 65000, 535.5129093024544
+[READ], 70000, 519.650155754874
+[READ], 75000, 542.4910615386773
+[READ], 80000, 466.0686416725239
+[READ], 85000, 427.81852460601374
+[READ], 90000, 405.1177708978328
+[READ], 95000, 422.01546250904124
+[READ], 100000, 452.39112806239905
+[READ], 105000, 412.48815228966987
+[READ], 110000, 448.99118942731275
+[CLEANUP], Operations, 16
+[CLEANUP], AverageLatency(us), 0.6875
+[CLEANUP], MinLatency(us), 0
+[CLEANUP], MaxLatency(us), 3
+[CLEANUP], 0, 0.4
+[CLEANUP], 25000, 0.8181818181818182
+[UPDATE], Operations, 1499379
+[UPDATE], AverageLatency(us), 557.0188017839386
+[UPDATE], MinLatency(us), 202
+[UPDATE], MaxLatency(us), 210134
+[UPDATE], Return=OK, 1499753
+[UPDATE], 0, 760.8097950728712
+[UPDATE], 5000, 593.2042812835155
+[UPDATE], 10000, 582.3160622499395
+[UPDATE], 15000, 631.294301496186
+[UPDATE], 20000, 577.3995412585838
+[UPDATE], 25000, 561.0856454878783
+[UPDATE], 30000, 588.8922060196825
+[UPDATE], 35000, 572.2785856698688
+[UPDATE], 40000, 553.847084383885
+[UPDATE], 45000, 557.912980814989
+[UPDATE], 50000, 571.3721084121426
+[UPDATE], 55000, 616.0757076343211
+[UPDATE], 60000, 581.7081830908243
+[UPDATE], 65000, 576.6103376090591
+[UPDATE], 70000, 552.3579299011288
+[UPDATE], 75000, 576.0953517429209
+[UPDATE], 80000, 492.8711242040112
+[UPDATE], 85000, 458.53831420733985
+[UPDATE], 90000, 443.89665927040824
+[UPDATE], 95000, 460.7078660763339
+[UPDATE], 100000, 483.75069530943404
+[UPDATE], 105000, 459.1565766550523
+[UPDATE], 110000, 498.4681971048399
+
+
+
+----
+bash start-processes-local.sh 3
+bash exec.sh 16 1000 127.0.0.1:35000,127.0.0.1:35001,127.0.0.1:35002 50 50

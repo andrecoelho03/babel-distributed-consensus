@@ -1,0 +1,59 @@
+# ============================
+# Compiled Java
+# ============================
+*.class
+*.jar
+*.war
+*.ear
+*.aar
+
+# ============================
+# IntelliJ IDEA
+# ============================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# ============================
+# Build outputs
+# ============================
+build/
+target/
+dist/
+bin/
+
+# ============================
+# Maven
+# ============================
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# ============================
+# Gradle
+# ============================
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# ============================
+# OS
+# ============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ============================
+# temp
+# ============================
+
+*.tmp
+*.temp
+*.swp
+*.bak
